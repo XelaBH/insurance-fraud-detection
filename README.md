@@ -14,7 +14,7 @@ A small share of motor insurance claims are fraudulent, but they drive up losses
 - Target: `FraudFound` (Yes/No)
 - **Severe class imbalance:** only about **6%** of claims are fraudulent
 
-![Class distribution](images/class_distribution.png)
+![Class distribution](class_distribution.png)
 
 Source: automobile insurance claims dataset provided for teaching at Queen Mary University of London, loaded directly in the notebook from a public GitLab repository.
 
@@ -39,7 +39,7 @@ Source: automobile insurance claims dataset provided for teaching at Queen Mary 
 | KNN | 63.3% | 67.2% | 0.10 | 0.18 |
 | Weighted KNN | 63.3% | 67.2% | 0.10 | 0.18 |
 
-![Logistic regression confusion matrix](images/confusion_matrix_logreg.png)
+![Logistic regression confusion matrix](confusion_matrix_logreg.png)
 
 Logistic regression caught **259 of 305** fraudulent claims and missed only 46. The cost was **1,638 false alarms**, which is why precision is low.
 
